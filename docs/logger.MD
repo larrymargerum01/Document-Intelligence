@@ -1,3 +1,3 @@
 # `logger.py`
 
-This module sets up application-wide structured logging for DocMind.
+This module defines and applies a global shared rate limiter for all API routes using SlowAPI.
