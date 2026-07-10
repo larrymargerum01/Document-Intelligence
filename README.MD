@@ -202,9 +202,6 @@ It focuses on:
 ## Live Demo
 
 Access the app at:  
-> **The live demo is currently offline**.  
-
-[https://docmind-production-6f75.up.railway.app/](https://docmind-production-6f75.up.railway.app/)  
 
 > **Best viewed on desktop**.  
 > **Metadata stored in a managed MongoDB instance hosted on Railway**.  
@@ -224,7 +221,7 @@ You can run DocMind either via **Docker** (recommended) or directly using **Uvic
 #### 1. Clone the repository
 
 ```bash
-git clone https://github.com/newblathe/DocMind.git
+git clone https://github.com/larrymargerum01/Document-Intelligence
 ```
 
 #### 2. Create a .env file
